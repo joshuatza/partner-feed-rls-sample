@@ -1,0 +1,7 @@
+[
+  { "id": "BH-200", "productName": "Oak Side Table", "priceCents": 8900, "currencyCode": "GBP", "productUrl": "https://beta-home.example/items/bh-200", "imageUrl": "https://beta-home.example/media/bh-200.png" },
+  { "id": "BH-201", "productName": "Linen Throw", "priceCents": 3450, "currencyCode": "GBP", "productUrl": "https://beta-home.example/items/bh-201", "imageUrl": "https://beta-home.example/media/bh-201.png" },
+  { "id": "BH-202", "productName": "Ceramic Planter", "priceCents": 1999, "currencyCode": "GBP", "productUrl": "https://beta-home.example/items/bh-202", "imageUrl": "https://beta-home.example/media/bh-202.png" },
+  { "id": "BH-203", "productName": "Desk Lamp", "priceCents": 4200, "currencyCode": "GBP", "productUrl": "https://beta-home.example/items/bh-203" },
+  { "id": "BH-204", "productName": "Wool Rug 120x180", "priceCents": 15900, "currencyCode": "GBP", "productUrl": "https://beta-home.example/items/bh-204", "imageUrl": "https://beta-home.example/media/bh-204.png" }
+]
