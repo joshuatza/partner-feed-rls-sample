@@ -1,0 +1,25 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // Trimmed from `supabase init` (CLI 3.5.0). Anything not listed keeps its default.
+  "project_id": "partner-feed-rls-sample",
+
+  "api": {
+    "schemas": ["public"],
+    // New objects in `public` are NOT reachable by anon/authenticated/service_role unless a
+    // migration grants access. Exposure is opt-in; see migrations/*_access.sql.
+    "auto_expose_new_tables": false
+  },
+
+  "db": {
+    "major_version": 17,
+    "seed": { "enabled": true, "sql_paths": ["./seed.sql"] }
+  },
+
+  // The sample needs Postgres, Auth and the Data API only.
+  "realtime": { "enabled": false },
+  "studio": { "enabled": false },
+  "local_smtp": { "enabled": false },
+  "storage": { "enabled": false },
+  "edge_runtime": { "enabled": false },
+  "analytics": { "enabled": false }
+}
